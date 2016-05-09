@@ -1,0 +1,1 @@
+The Cascade Web Service Library is a reusable code library written in PHP, allowing users to write web service programs to manipulate assets in Cascade CMS.
